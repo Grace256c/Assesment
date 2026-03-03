@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #e3f6f5;
+  color: #272343;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: #ffffff;
+}
+
+.logo {
+  font-weight: 700;
+}
+
+.logo span {
+  color: #bae8e8;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #272343;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #bae8e8;
+}
+
+/* Page Banner */
+.page-banner {
+  text-align: center;
+  padding: 80px 10%;
+  background: #bae8e8;
+}
+
+.page-banner span {
+  color: #ffffff;
+}
+
+/* Story*/
+.about-story {
+  padding: 80px 10%;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-label {
+  background: #fafafa;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.about-story h2 {
+  margin: 20px 0;
+}
+
+.about-story span {
+  color: #bae8e8;
+}
+
+.about-story p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Values */
+.values-section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.values-grid {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.value-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  flex: 1;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.value-icon {
+  font-size: 30px;
+  color: #bae8e8;
+  margin-bottom: 15px;
+}
+
+/* Cta*/
+.cta-section {
+  background: #272343;
+  color: #ffffff;
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.cta-section span {
+  color: #bae8e8;
+}
+
+.cta-buttons {
+  margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.btn-primary {
+  background: #bae8e8;
+  color: #272343;
+}
+
+.btn-secondary {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+/* Footer */
+footer {
+  background: #ffffff;
+  padding: 40px 10%;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.bottom-bar {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 900px) {
+  .values-grid {
+    flex-direction: column;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
